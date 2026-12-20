@@ -1,0 +1,57 @@
+{
+  "bookstore": "BookSphere Online Bookstore",
+  "inventoryDate": "2026-12-19",
+  "books": [
+    {
+      "bookId": "BK1001",
+      "title": "Coding for Beginners: A Hands-On Guide",
+      "authors": [
+        { "firstName": "Maria", "lastName": "Lopez" },
+        { "firstName": "James", "lastName": "Carter" }
+      ],
+      "genre": "Technology",
+      "publisher": "Bright Path Press",
+      "publicationDate": "2023-03-15",
+      "quantity": 42,
+      "price": 34.99
+    },
+    {
+      "bookId": "BK1002",
+      "title": "The Lighthouse Secret",
+      "authors": [
+        { "firstName": "Emily", "lastName": "Hart" }
+      ],
+      "genre": "Mystery",
+      "publisher": "Harbor Lane Books",
+      "publicationDate": "2021-09-07",
+      "quantity": 18,
+      "price": 15.50
+    },
+    {
+      "bookId": "BK1003",
+      "title": "Data Made Simple",
+      "authors": [
+        { "firstName": "Kevin", "lastName": "Nguyen" },
+        { "firstName": "Aisha", "lastName": "Brooks" },
+        { "firstName": "Daniel", "lastName": "Reed" }
+      ],
+      "genre": "Education",
+      "publisher": "Summit Learning Publishing",
+      "publicationDate": "2024-01-22",
+      "quantity": 27,
+      "price": 49.95
+    },
+    {
+      "bookId": "BK1004",
+      "title": "Fields of Gold: Stories from the Heartland",
+      "authors": [
+        { "firstName": "Sarah", "lastName": "Mitchell" }
+      ],
+      "genre": "Fiction",
+      "publisher": "Crossroads Publishing",
+      "publicationDate": "2022-06-30",
+      "quantity": 9,
+      "price": 19.99
+    }
+  ]
+}
