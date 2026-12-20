@@ -9,6 +9,7 @@ A relational database I designed and built for a fictional online bookstore, Boo
 | `booksphere.sql` | Oracle SQL script that drops, creates and fills 9 tables, then runs 7 example queries |
 | `booksphere_inventory.json` | Book inventory exported as JSON (semi-structured data) |
 | `booksphere_inventory.xml` | The same inventory as XML |
+| `booksphere-erd.png` | Entity relationship diagram (ERD) for the bookstore |
 
 ## How the database is designed
 
@@ -16,6 +17,12 @@ A relational database I designed and built for a fictional online bookstore, Boo
 - **Normalized** so each fact is stored once. Two bridge tables (`book_authors` and `order_items`) handle the many-to-many relationships between books and authors, and between orders and books.
 - **Data rules built in:** primary and foreign keys, `UNIQUE` emails and ISBNs, `CHECK` constraints (prices can't be negative, ratings must be 1 to 5) and sensible defaults.
 - I started from an entity relationship diagram (ERD), converted it to tables and applied normalization before writing any SQL.
+
+## Entity relationship diagram
+
+The full ERD I designed first, before building the tables:
+
+![BookSphere ERD](booksphere-erd.png)
 
 ## Example queries
 
