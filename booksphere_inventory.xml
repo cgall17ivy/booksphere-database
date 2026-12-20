@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore name="BookSphere Online Bookstore" inventoryDate="2026-12-19">
+  <book bookId="BK1001">
+    <title>Coding for Beginners: A Hands-On Guide</title>
+    <authors>
+      <author>
+        <firstName>Maria</firstName>
+        <lastName>Lopez</lastName>
+      </author>
+      <author>
+        <firstName>James</firstName>
+        <lastName>Carter</lastName>
+      </author>
+    </authors>
+    <genre>Technology</genre>
+    <publisher>Bright Path Press</publisher>
+    <publicationDate>2023-03-15</publicationDate>
+    <quantity>42</quantity>
+    <price currency="USD">34.99</price>
+  </book>
+  <book bookId="BK1002">
+    <title>The Lighthouse Secret</title>
+    <authors>
+      <author>
+        <firstName>Emily</firstName>
+        <lastName>Hart</lastName>
+      </author>
+    </authors>
+    <genre>Mystery</genre>
+    <publisher>Harbor Lane Books</publisher>
+    <publicationDate>2021-09-07</publicationDate>
+    <quantity>18</quantity>
+    <price currency="USD">15.50</price>
+  </book>
+  <book bookId="BK1003">
+    <title>Data Made Simple</title>
+    <authors>
+      <author>
+        <firstName>Kevin</firstName>
+        <lastName>Nguyen</lastName>
+      </author>
+      <author>
+        <firstName>Aisha</firstName>
+        <lastName>Brooks</lastName>
+      </author>
+      <author>
+        <firstName>Daniel</firstName>
+        <lastName>Reed</lastName>
+      </author>
+    </authors>
+    <genre>Education</genre>
+    <publisher>Summit Learning Publishing</publisher>
+    <publicationDate>2024-01-22</publicationDate>
+    <quantity>27</quantity>
+    <price currency="USD">49.95</price>
+  </book>
+  <book bookId="BK1004">
+    <title>Fields of Gold: Stories from the Heartland</title>
+    <authors>
+      <author>
+        <firstName>Sarah</firstName>
+        <lastName>Mitchell</lastName>
+      </author>
+    </authors>
+    <genre>Fiction</genre>
+    <publisher>Crossroads Publishing</publisher>
+    <publicationDate>2022-06-30</publicationDate>
+    <quantity>9</quantity>
+    <price currency="USD">19.99</price>
+  </book>
+</bookstore>
